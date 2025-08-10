@@ -7,7 +7,7 @@ const ExperienceCard = ({company, description , startDate , endDate}) => {
     <div className="w-full p-6 mb-2 project-card custom-transition bg-hover-dark rounded-2xl relative ">
         <div className="project-content-wrapper flex flex-col gap-4 justify-between font-pop">
           <div className="project-content">
-            <div className="w-[60%] font-pop flex flex-col gap-4">
+            <div className="w-[85%] md:w-[60%] font-pop flex flex-col gap-4">
               <h4 className="text-white text-2xl text-medium-custom font-semibold">
                 {company}
               </h4>

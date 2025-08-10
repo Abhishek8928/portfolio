@@ -6,7 +6,7 @@ import { toolsConfig } from "../Utils/constant";
 import ToolCard from './ToolCard';
 const ToolsWrapper = () => {
   return (
-    <div className="project-wrapper  max-h-screen pt-[120px]">
+    <div className="project-wrapper   pt-[120px]">
       <h2 className="text-5xl md:text-8xl pb-4 font-pop uppercase text-white font-bold leading-none">
        PREMIUM
         <br />

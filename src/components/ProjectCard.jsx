@@ -5,7 +5,7 @@ import React from 'react'
 const ProjectCard = ({id , title , subtitle , imageUrl}) => {
   return (
     
-        <div className="w-full p-4 mb-2 project-card custom-transition bg-hover-dark rounded-2xl flex gap-[2vw] items-center  relative ">
+        <div className="w-full p-4 mb-4 project-card custom-transition bg-hover-dark rounded-2xl flex gap-[2vw] items-center  relative ">
           <div className="project-img w-[150px] overflow-hidden rounded-xl h-[150px] bg-red-900">
 
             <img className="w-full h-full object-cover" src={imageUrl} alt="" />

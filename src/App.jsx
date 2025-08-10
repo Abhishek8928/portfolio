@@ -2,6 +2,7 @@ import { Canvas } from "@react-three/fiber";
 import "./index.css";
 import { OrbitControls } from "@react-three/drei";
 import Mesh from "./components/Mesh";
+import Lenis from 'lenis'
 import {
   Bloom,
   EffectComposer,
@@ -33,6 +34,9 @@ const App = () => {
   const gui = useRef(null);
 
   useEffect(() => {
+    const lenis = new Lenis({
+  autoRaf: true,
+});
     if (!gui.current) {
       gui.current = new GUI();
 

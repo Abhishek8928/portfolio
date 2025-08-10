@@ -3,7 +3,7 @@ import {projectConfig} from "../Utils/constant.js"
 import ProjectCard from "./ProjectCard.jsx";
 const ProjectWrapper = () => {
   return (
-    <div className="project-wrapper min-h-screen pt-[120px]">
+    <div className="project-wrapper  pt-[120px]">
       <h2 className="text-5xl md:text-8xl pb-4 font-pop uppercase text-white font-bold leading-none">
         Recent
         <br />
